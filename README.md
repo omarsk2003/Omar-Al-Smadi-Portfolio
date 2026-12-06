@@ -1,12 +1,58 @@
-# Omar Al-Smadi — Portfolio
 
-Open `index.html` in any modern browser. No build step is needed. Upload all files to your GitHub Pages repository to publish.
+# Omar Al-Smadi | Personal Portfolio
 
-The supplied original portrait is copied without any modification. The résumé is the public PDF from the previous version. Project descriptions are based on the CV; no fictional screenshots or logos are included. The Education section lists the university degree only. The contact section retains a two-column layout with fully clickable contact cards, including a phone number. The hero has no Email me button.
+A professional portfolio showcasing my projects, technical skills, 
+professional experience, and academic background as a Junior Full Stack .NET Developer.
 
-## Organization logo sources
-- Orange original brand artwork published in Delta Informatics' partner listing: https://delta.com.jo/storage/119/Orange_logo.png
-- Delta Informatics logo from its official website: https://delta.com.jo/build/assets/logo-dark-BZ_RL5lQ.png
-- JUST emblem from German Jordanian University's institutional partner page: https://www.gju.edu.jo/sites/default/files/just-jordan.png
+## Live Demo
 
-These are linked directly because downloading external files was unavailable during creation. They require internet access; if an image fails to load, the organization name remains readable. Replace these URLs with locally saved original logo files for a fully offline site. No substitute logo is drawn. Organization trademarks belong to their respective owners.
+[Visit My Portfolio](https://omarsk2003.github.io/)
+
+## About Me
+
+I am a Software Engineering graduate from Jordan University of Science 
+and Technology (JUST) and a Full Stack Web Development Trainee at 
+Orange Coding Academy.
+
+I am passionate about building reliable, user-friendly web applications 
+and solving real-world business problems.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Git & GitHub
+- GitHub Pages
+
+## Features
+
+- Modern and professional UI/UX
+- Fully responsive design
+- Professional experience and education
+- Featured projects
+- Technical and soft skills
+- Downloadable CV
+- Direct contact links
+
+## Featured Projects
+
+- LIFT — Fitness & Nutrition Coaching Platform
+- STMS — Sourcing & Tender Management System
+- TREAQ — Pharmacy Delivery & Management System
+
+## Run Locally
+
+Clone the repository and open `index.html` in your browser.
+
+No additional dependencies or installations are required.
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/omarkamalalsmadi/)
+- [GitHub](https://github.com/omarsk2003)
+- Email: omarkalsmadi2003@gmail.com
+
+---
+
+Developed by Omar Al-Smadi.
