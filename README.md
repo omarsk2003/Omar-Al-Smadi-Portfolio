@@ -6,7 +6,7 @@ professional experience, and academic background as a Junior Full Stack .NET Dev
 
 ## Live Demo
 
-[Visit My Portfolio](https://omarsk2003.github.io/)
+[Visit My Portfolio](https://omarsk2003.github.io/Omar-Al-Smadi-Portfolio/)
 
 ## About Me
 
